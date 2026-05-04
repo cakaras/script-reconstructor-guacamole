@@ -1,6 +1,6 @@
 # Guacamole Protocol Screen Reconstructor (v3)
 
-Alat bantu analisis forensik dan triage untuk merekonstruksi tampilan layar *Virtual Machine* secara real-time dari *traffic* protokol Apache Guacamole. Skrip ini dikembangkan khusus dengan teknik *reverse-engineering* terhadap implementasi protokol yang digunakan pada platform analisis malware (tria.ge).
+script exploit untuk merekonstruksi tampilan layar *Virtual Machine* secara real-time dari *traffic* protokol Apache Guacamole. Skrip ini dikembangkan khusus dengan teknik *reverse-engineering* terhadap implementasi protokol yang digunakan.
 
 ## 🚀 Fitur Utama
 
@@ -27,7 +27,7 @@ Alat bantu analisis forensik dan triage untuk merekonstruksi tampilan layar *Vir
 3. **Eksekusi**:
    - Buka tab baru dengan alamat `about:blank` (disarankan mode Incognito/Private).
    - Buka Console DevTools.
-   - Tempel (*paste*) seluruh isi skrip dan tekan **Enter**.
+   - Tempel (*paste*) seluruh isi skrip, lalu ganti ednpoint url dengan websocket tekan **Enter**.
 
 ## 📊 Perintah Konsol
 

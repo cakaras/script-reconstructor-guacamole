@@ -8,7 +8,7 @@
 
 (function() {
 
-// ── Replace WS_URL DI SINI ───────────────────────────────────────────
+// ── Replace WS_URL IN HERE ───────────────────────────────────────────
 const WS_URL = "wss://tria.ge/live/SAMPLE-ID/SAMPLE-ID-behavioral1?control=false&v=2&timestamp=XXXX&sig=XXXX&thumb=true";
 // ────────────────────────────────────────────────────────────────
 
